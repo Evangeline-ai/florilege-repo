@@ -1,0 +1,19 @@
+Architectures: aarch64
+Codename: stable
+Components: main
+Date: Wed, 09 Dec 2026 08:39:19 +0000
+Label: Florilege
+Origin: Florilege
+Suite: stable
+MD5Sum:
+ 72cd95347d8f3795bd6d78b08f548c66              144 Release
+ 09c6c215c5b3a526d62c672d8bd6c011            25479 main/binary-aarch64/Packages
+SHA1:
+ e84fe6eab4f8e7552c27ab2306d77aca97e2ae0f              144 Release
+ 277e79a091d6bbea98ce96322e923a96861f3445            25479 main/binary-aarch64/Packages
+SHA256:
+ 5815ece01ac927a93100ce9e34274c791dba118b96d90c2475cd6d4b835ea806              144 Release
+ 6942a0365a50d54a8193607a86f916eb65e19ba6cd5f83435fe71d96141656d6            25479 main/binary-aarch64/Packages
+SHA512:
+ 471fde1feb6b472ed4fc08f138955f589ae286a2361ecfc9ba99407956435474c82c440451c4f5e45dd51da6b2cd4558eb878886240671ce9dcc02ef5f40a7b0              144 Release
+ 84f5c5aea27c12c68af1872cf58bff6b86b14ba7e47586650ad6ae59c3b9a5a835947191c865d994740dfa33f559b3b6d05d10328f8ca057b542a68a9cd3e5cd            25479 main/binary-aarch64/Packages

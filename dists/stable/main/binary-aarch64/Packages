@@ -1,0 +1,644 @@
+Package: ca-certificates
+Architecture: all
+Version: 1:2026.11.05-1
+Maintainer: @termux
+Installed-Size: 240
+Filename: pool/main/ca-certificates_1:2026.11.05-1_all.deb
+Size: 110160
+MD5sum: 95295743abfcc1d04f312025ff0ad65f
+SHA1: fdd40b8501863eb81c7b77088c1bd79ffb0d68d1
+SHA256: 37e8bd9636f49ebc05e911be56b7e6b2316a3dfb5ffa6a237ec994ac8369f67f
+SHA512: 84372c5a367bd60ff34bdde3354c9c279d82035a26cadf2744bd6145cca3dcccd2b87ef0d8b0b465790378fdfe27bb47c79c2462af3e568bbcbba602608ae4c6
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates
+
+Package: clang
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 186984
+Depends: libcompiler-rt, lld, llvm, ndk-sysroot, libllvm (= 21.1.8-3)
+Breaks: libllvm (<< 16.0.0), clangd
+Replaces: libllvm (<< 16.0.0), clangd
+Filename: pool/main/clang_21.1.8-3_aarch64.deb
+Size: 30776080
+MD5sum: 0e6c77f8130fed2f12ed004991fb373a
+SHA1: a1cb269104f76d166d8667cd1a93590f1139ee27
+SHA256: 369463314b690b4de784d4bb1994c2d0d4219e502f0619d547bafc9b2b6a53c9
+SHA512: 4d64cda9716b775695daa4940648418f4217bdac3967eacef0a5e4787cf638f007a51ee0b7eae15497e41a3f4d90eb2be962ca5e8c6de8b6ec382af1378f9521
+Homepage: https://clang.llvm.org/
+Description: C language frontend for LLVM
+
+Package: gdbm
+Architecture: aarch64
+Version: 1.26-1
+Maintainer: @termux
+Installed-Size: 584
+Depends: readline
+Breaks: gdbm-dev
+Replaces: gdbm-dev
+Filename: pool/main/gdbm_1.26-1_aarch64.deb
+Size: 150224
+MD5sum: 458866262fe4f1f23051f9f6a43dcb22
+SHA1: d4ec5a13ea93415373e157e659cc2c0bd2a35b9a
+SHA256: 875b4486413b3c11951dd57383f4c5359561f040d97aa7c4ef4583180c4bd2eb
+SHA512: 9902c520d82ec2b5cc713ce75863fcddb9bd57b096eac806c2f6a2d6a69eb9a7d34661398753ddfcf43d0c87b4eaa476fe4013f38b233ca921045f7e12e8ac76
+Homepage: https://www.gnu.org.ua/software/gdbm/
+Description: Library of database functions that use extensible hashing
+
+Package: git
+Architecture: aarch64
+Version: 2.56.1
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 25088
+Depends: libcurl, libexpat, libiconv, less, openssl, pcre2, zlib
+Recommends: openssh
+Suggests: perl
+Filename: pool/main/git_2.56.1_aarch64.deb
+Size: 4566484
+MD5sum: 3f0645d226ab4a75113bf07201d575f1
+SHA1: 691fb196a4926316829db6219635b97d3d2979ab
+SHA256: 1418599c3a5de80db6d46dbc8c51c29fef49a12559ae70793701f5abca507df4
+SHA512: ae769a0698583b7b327710b927e1bce0eda795e380e556e7a351012af207b0218645a701e96daa294cd9af48d6b7eea1b89343a7ffedcc6ba9a754790343d4c7
+Homepage: https://git-scm.com/
+Description: Fast, scalable, distributed revision control system
+
+Package: less
+Architecture: aarch64
+Version: 710
+Essential: yes
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 420
+Depends: ncurses, pcre2
+Replaces: lazyread
+Filename: pool/main/less_710_aarch64.deb
+Size: 143400
+MD5sum: faa46bf060c76b325b231466576eba65
+SHA1: 2b1ef3f2a0e68214525d03a4d4916eea5d06a5c1
+SHA256: c09eace49370485ad6068cabaebe5b9ea942c6d7c20c8dddcd8630a4581cbd22
+SHA512: 8822b625a010214be16e313fad4a9cea29a6040133430efdcf451ddb66013dda04f5c2d980a67dfce27e671af0d105488de5333c15e9dab15cad6707bf83e1d8
+Homepage: https://www.greenwoodsoftware.com/less/
+Description: Terminal pager program used to view the contents of a text file one screen at a time
+
+Package: libandroid-glob
+Architecture: aarch64
+Version: 0.6-3
+Maintainer: @termux
+Installed-Size: 64
+Breaks: libandroid-glob-dev
+Replaces: libandroid-glob-dev
+Filename: pool/main/libandroid-glob_0.6-3_aarch64.deb
+Size: 7080
+MD5sum: 05b7f1e16fcc0fa306dfd81193ad8fdc
+SHA1: 5850bf7658131f05c065b1fb5e5136f343e47db9
+SHA256: 2403db00ade8ac5e0a55e71025504814d3df14f8ceec383e88366f7a736791ab
+SHA512: f4f7dacfffb9be02f3f16b5b18ad3bb6019ace471673af1a8149bbefdfd2513b41c840bed463f97d05d05dbf96932418e695088f092c408741e9da72c215c664
+Homepage: https://man7.org/linux/man-pages/man3/glob.3.html
+Description: Shared library for the glob(3) system function
+
+Package: libandroid-posix-semaphore
+Architecture: aarch64
+Version: 0.1-4
+Maintainer: @termux
+Installed-Size: 52
+Filename: pool/main/libandroid-posix-semaphore_0.1-4_aarch64.deb
+Size: 4168
+MD5sum: cee8846bddd26a61b0c624387892a201
+SHA1: 555610bcc66bcb9a64e8bd3fddde999bed79e85d
+SHA256: c7319c2523e65170e01241d411570fc7413839671e67fb72492e95cd0ee49804
+SHA512: 943feda221e793ba49b4c5b32f5c3db6715a76c5bbf10495b729a34f09ec90f8875eab7e2b1870dc9de6a3a8e096f934b6742440b42364266274fee48b18c61a
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+Description: Shared library for the posix semaphore system function
+
+Package: libandroid-spawn
+Architecture: aarch64
+Version: 0.3
+Maintainer: @termux
+Installed-Size: 96
+Depends: libc++
+Filename: pool/main/libandroid-spawn_0.3_aarch64.deb
+Size: 16172
+MD5sum: 37473fe45cd1ff04421c5a6eb8e41968
+SHA1: 0cd705e90a63ca01c271fa01db3ec9ee7976494e
+SHA256: 393a90ca5b345010f7b0c194bf86556d6fb461dac64f5b1c1fa9ba25e6163c53
+SHA512: c2c243665163a26395eb11694cf2d7e4d45b23cfd1fb977fc106eec5bc2fc78108dbf9cc179117de433b148b71e87e643adb08336f808804012cec142b7d1f0c
+Homepage: https://man7.org/linux/man-pages/man3/posix_spawn.3.html
+Description: Shared library for the posix_spawn system function
+
+Package: libandroid-support
+Architecture: aarch64
+Version: 29-1
+Essential: yes
+Maintainer: @termux
+Installed-Size: 76
+Filename: pool/main/libandroid-support_29-1_aarch64.deb
+Size: 10996
+MD5sum: 88e49b5593766a9e937e2a48f367b491
+SHA1: 9f864f5dd5b439736465f33052f73e0f1f4f47f2
+SHA256: fe15f4e67de7800ecc644e516534e32c3d88432bba2c36520a561d3024ae136f
+SHA512: ec6170fff478db9d0690c9c4d2c299c6ae1af7327ad9b2a62236c18c073acd26c14f5f938f57bea0edff0cbb25e174dce26170a9ba77ba8aab5611e09becb1bf
+Homepage: https://github.com/termux/libandroid-support
+Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
+
+Package: libbz2
+Architecture: aarch64
+Version: 1.0.8-8
+Essential: yes
+Maintainer: @termux
+Installed-Size: 108
+Breaks: libbz2-dev
+Replaces: libbz2-dev
+Filename: pool/main/libbz2_1.0.8-8_aarch64.deb
+Size: 26172
+MD5sum: f2d0726da7730f4e81bf80f3801cde2c
+SHA1: 393c5ccb19c44c44f231a3d302133ddf7ecf4246
+SHA256: c68d63c36b06429d1b3ca2f181a9a8c20fa691274f96da8a1aa52b6fa9c31d3b
+SHA512: 5d162f2687fd3abe64a44e259e9b38be0cb8c57b7eb28dab3c1524c7884505fbf54a2bb8ab54ab9649ada37898bcdb9614ff233243ed9ad7d58c08629b752b8e
+Homepage: http://www.bzip.org/
+Description: BZ2 format compression library
+
+Package: libc++
+Architecture: aarch64
+Version: 30
+Essential: yes
+Maintainer: @termux
+Installed-Size: 1432
+Filename: pool/main/libc++_30_aarch64.deb
+Size: 341452
+MD5sum: 14b1c30fcf433706be0fb46d964a1eb3
+SHA1: ef70d84d74b3c8fb6d5bd6f1b79265961132e388
+SHA256: 0a706ceeb6b297d819a5a2d94515a56394e4dc6ebff008b00b8b81ecb1934728
+SHA512: c6d87c35b3f0eca2a10df9a2d07fbe166f1a2b8729a655b74d0fc60c20b6fce0298b2da0329bc6dc2890f12068e18b3e9e96a84fb8a15762ba8fe32fba188e2b
+Homepage: https://libcxx.llvm.org/
+Description: C++ Standard Library
+
+Package: libcompiler-rt
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 33964
+Depends: libc++
+Conflicts: libllvm (<< 21.1.3), ndk-multilib (<< 23b-6)
+Filename: pool/main/libcompiler-rt_21.1.8-3_aarch64.deb
+Size: 3026340
+MD5sum: b5b2671dd2486345704abee8a8876f0f
+SHA1: 9977bf23ef9d2d83f81dfcbc5b0f78863a5ad8be
+SHA256: 4c46fcb53a8f1007039c2bf991fbfcfdc12424df924daa39bce21d6026b69e3c
+SHA512: a345436e85e86d53ff87a40f36ff6b4af54c9229a47c7bcd118cd3528e6c4a8d6d70cffffc2c8c86a96cf1a88a0ba58d1229b8c2bc2b06ab316d6f66ecea7750
+Homepage: https://clang.llvm.org/
+Description: Compiler runtime libraries for clang
+
+Package: libcrypt
+Architecture: aarch64
+Version: 0.2-6
+Maintainer: @termux
+Installed-Size: 72
+Depends: openssl
+Breaks: libcrypt-dev
+Replaces: libcrypt-dev
+Filename: pool/main/libcrypt_0.2-6_aarch64.deb
+Size: 8880
+MD5sum: f0110675ab291e600b96eb2516a39423
+SHA1: 55f9160d324018a7a8c2d8f24a5ff444ee9c072d
+SHA256: fd578cb314c232f8e85d3d1391579fc600e574aff6edf97abcf133c1e4e4a4a1
+SHA512: 3107dd46d18867039047687ebdbbe40a238cacbbd523b3740dc035e42067a79b82c850cd176c7bd3b10672c86515798f3d1612aa26ed28f627165c32e2b440ac
+Homepage: http://michael.dipperstein.com/crypt/
+Description: A crypt(3) implementation
+
+Package: libcurl
+Architecture: aarch64
+Version: 8.23.0
+Essential: yes
+Maintainer: @termux
+Installed-Size: 3556
+Depends: libnghttp2, libnghttp3, libngtcp2, libssh2, openssl (>= 1:3.2.1-1), zlib
+Conflicts: apt (<< 1.4.8-8)
+Breaks: libcurl-dev
+Replaces: libcurl-dev
+Filename: pool/main/libcurl_8.23.0_aarch64.deb
+Size: 1043596
+MD5sum: fe9bebe66e4bd0a70078179a60fc8045
+SHA1: 6567d96c720c5cee7a0386b2442b5070823fd7fd
+SHA256: 2fb698951dffd1d19322f639b1a47f192be2c95c036371f6f302a0c05c0d6cdf
+SHA512: f0796ecfd225192e2168ae2a5beeb1637d7bcdac8f6bd2357103bd9fd9e020b403820c48f6ddb874123df26819d76578bce94967f35e2d0470d6a7ec181a06ba
+Homepage: https://curl.se/
+Description: Easy-to-use client-side URL transfer library
+
+Package: libedit
+Architecture: aarch64
+Version: 20260512-3.1-0
+Maintainer: @termux
+Installed-Size: 316
+Depends: ncurses
+Breaks: libedit-dev
+Replaces: libedit-dev
+Filename: pool/main/libedit_20260512-3.1-0_aarch64.deb
+Size: 87764
+MD5sum: 76ba5bade9da6e5303e4c58e9e2d003a
+SHA1: 4329a063f2b0536c222ef2cf3540076501c93601
+SHA256: d3b38fec5f987e8de3167e75ba0f245bae02f4bdac725ee4dafd9d4064fc5604
+SHA512: d05e4c85dcab06614b076aa0b9b2c1c1516cc711473d212cae3222630a7e1d9b90ccf331357cb31b7d6d508dd0b06c46359e3adc6ba7b0b0aa9d022860d6cbcd
+Homepage: https://thrysoee.dk/editline/
+Description: Library providing line editing, history, and tokenization functions
+
+Package: libexpat
+Architecture: aarch64
+Version: 2.10.0
+Maintainer: @termux
+Installed-Size: 424
+Breaks: libexpat-dev
+Replaces: libexpat-dev
+Filename: pool/main/libexpat_2.10.0_aarch64.deb
+Size: 102348
+MD5sum: f53b5c39eddc93a99e01bb9a92318944
+SHA1: 2c2952d68aee29626162a05f36db7c2dc45f3d4b
+SHA256: 313803d8b980e44a1ab3128addec712af91c8ca36616fb63065e74e1481e00ca
+SHA512: 16c3f6689f393323c43730cf63b0b464bbbefe55227a34bbb79f594730f8b03a0ad191ebe915c6c354e3ecebe2718f0c48c35e83c000c65b6f5736a03b424dd5
+Homepage: https://libexpat.github.io/
+Description: XML parsing C library
+
+Package: libffi
+Architecture: aarch64
+Version: 3.8.1
+Maintainer: @termux
+Installed-Size: 240
+Breaks: libffi-dev
+Replaces: libffi-dev
+Filename: pool/main/libffi_3.8.1_aarch64.deb
+Size: 35784
+MD5sum: 353e7b729c9e85ddcfb995eba90d310a
+SHA1: 4d254f399705ead1abe726d1fb571550691272eb
+SHA256: c317f288a4723bf88593cff5de81c1c5e6984a48cb69c7c3306144a21b0a4abc
+SHA512: fa09f9733a29450c2a1e380fd9feaaf8d7b56cee8436256c3fadeb3b1c81b7a3585736c0a63d1e46c4323ec9f10fdb9ceeee213815333e4c63aa1379cb3ef86f
+Homepage: https://sourceware.org/libffi/
+Description: Library providing a portable, high level programming interface to various calling conventions
+
+Package: libiconv
+Architecture: aarch64
+Version: 1.19.1
+Maintainer: @termux
+Installed-Size: 1220
+Breaks: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Replaces: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Filename: pool/main/libiconv_1.19.1_aarch64.deb
+Size: 562868
+MD5sum: 43807444d4d65eed6806c4c3654e2369
+SHA1: b2e8fa3e4b59c5dfc1b1a419c5b31026ae3705bd
+SHA256: df1a36578097e33320152e52d4338f659a240bf48aac7d658a1c7fb48b62c0ba
+SHA512: 66a284c3e407bfcd10067e89be3275aba86707e48dd2544c38fe11a5cb9a83bd8fb210c20e9f8490fd2500ce882a9a8ab71005c69bded6be9a1a86ac3d6f67cc
+Homepage: https://www.gnu.org/software/libiconv/
+Description: An implementation of iconv()
+
+Package: libllvm
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 166568
+Depends: libc++, libffi, libxml2, ncurses, zlib, zstd
+Conflicts: gcc, clang (<< 3.9.1-3)
+Breaks: libclang, libclang-dev, libllvm-dev
+Replaces: gcc, libclang, libclang-dev, libllvm-dev
+Filename: pool/main/libllvm_21.1.8-3_aarch64.deb
+Size: 29908192
+MD5sum: 61198882328643970538b20aa18d4792
+SHA1: a243e2fedeafd0336f0a6567e8f23168c772bd3c
+SHA256: a5cb1c0e81c9ff1b248b41c7f2312acf8bdc319ab6200e4a7d75766208a44290
+SHA512: b5f53f5cc59334b12c1e0261379ef10753a5bd82610aedf27f97ac74a082f139c7d13e6c66970622ad53a6234b9f01243c1b673423775eb3994d2b9be0b4af00
+Homepage: https://clang.llvm.org/
+Description: Modular compiler and toolchain technologies library
+
+Package: liblzma
+Architecture: aarch64
+Version: 5.8.4
+Essential: yes
+Maintainer: @termux
+Installed-Size: 872
+Breaks: liblzma-dev
+Replaces: liblzma-dev
+Filename: pool/main/liblzma_5.8.4_aarch64.deb
+Size: 194784
+MD5sum: 118b064dcf0e0f7a8633a9d87a856ffa
+SHA1: 639693b465d09fdc5fb613ea204a01816c6ed50f
+SHA256: 1e2faeb2a12319492a1a6f71281d3f8f2cf1c27bfa87bc51e497bce533599bbe
+SHA512: dcabf8e3a39198699e6f4912f01442a0dddf5be242e6af5aa30f5136774ac8f117c7b8a310e787b67a88a3fa1af6782f87e88410331f662518759e25e720babf
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression library
+
+Package: libnghttp2
+Architecture: aarch64
+Version: 1.71.0
+Maintainer: @termux
+Installed-Size: 520
+Breaks: libnghttp2-dev
+Replaces: libnghttp2-dev
+Filename: pool/main/libnghttp2_1.71.0_aarch64.deb
+Size: 96368
+MD5sum: daff41eddf9add1107d67a412487be3e
+SHA1: 32d3378a688745e578b3d9b05e99033d62368a55
+SHA256: e63ca0c39518b55863969deb26562ceb6c028cb8bb0f5444fc865b71b25e3250
+SHA512: e0f3f315a1a651efc9e4b833a2fb892d5456f90b06e619edb73f51b517bcbfa7a9d9351346346c3545e07c9e59c10c1feb24401eca293b5ff7900090123b0a40
+Homepage: https://nghttp2.org/
+Description: nghttp HTTP 2.0 library
+
+Package: libnghttp3
+Architecture: aarch64
+Version: 1.19.0
+Essential: yes
+Maintainer: @termux
+Installed-Size: 348
+Filename: pool/main/libnghttp3_1.19.0_aarch64.deb
+Size: 69868
+MD5sum: d2780d313914d354a5066beb9892c84f
+SHA1: 96f3983f70c8e39bb21fc8964b218dc10232576e
+SHA256: c68c2af6be226c421b436943d14b11629f93d21ddd058ee24b8e6bf9c6e21749
+SHA512: 9dc447058f85d08ac9e12e932c994ddd6f3d310c53274754781826347bf8314a288b0b12668a12d460435631e60c3e07198a9394540330d5a707c95b42dc0890
+Homepage: https://nghttp2.org/nghttp3/
+Description: HTTP/3 library written in C
+
+Package: libngtcp2
+Architecture: aarch64
+Version: 1.26.0
+Maintainer: @termux
+Installed-Size: 796
+Depends: openssl
+Filename: pool/main/libngtcp2_1.26.0_aarch64.deb
+Size: 175104
+MD5sum: 1d9da581ec3c3449f457e48f2f3d5710
+SHA1: 877abc166340736f4fb06714d7cb2820068de849
+SHA256: 711b9b0fc210b87a6b62a8ad722953c537f3dfd1efbf978fe89a013440d642b2
+SHA512: 339cae33cccba4a76acd82c60b4ddf30cb7263c77a660af10ca4003aa995e11e0890209786eb4d1c55ce04ac389e246db0d20b8030d7f7151b7ad52e746f7d06
+Homepage: https://github.com/ngtcp2/ngtcp2
+Description: Implementation of IETF QUIC protocol
+
+Package: libsqlite
+Architecture: aarch64
+Version: 3.54.1-1
+Maintainer: @termux
+Installed-Size: 3236
+Depends: zlib
+Breaks: libsqlite-dev
+Replaces: libsqlite-dev
+Filename: pool/main/libsqlite_3.54.1-1_aarch64.deb
+Size: 769556
+MD5sum: 264a4813a840dba11d28b1b98c00e157
+SHA1: 44ea16b28ac98541bdd5a0c444ffcd4247870427
+SHA256: 8506c7cbfa303822b4ede294631d8b4c146c1bbfec31c7b4556849f14c5bafbf
+SHA512: e86c7123ee58908008360175347701cfabcf73eabab6b35766e1d425daf786e1183d85eb1527b746c11d66669b7e1ead77c77d35bdb316b9deb14ea2a9d73294
+Homepage: https://www.sqlite.org
+Description: Library implementing a self-contained and transactional SQL database engine
+
+Package: libssh2
+Architecture: aarch64
+Version: 1.11.1-2
+Maintainer: @termux
+Installed-Size: 1156
+Depends: openssl, zlib
+Breaks: libssh2-dev
+Replaces: libssh2-dev
+Filename: pool/main/libssh2_1.11.1-2_aarch64.deb
+Size: 219412
+MD5sum: b2ffc2ea182edf5210ee51a33c2b8d84
+SHA1: 07515a582e4c86520a6c5460de754e593f5926dd
+SHA256: 575ac08ab8b68c8deffa591e3bf240fdef8814ceab5dbd52da49377415c49de6
+SHA512: 3559f016bce42411787ce31527d222ebf8ef213d527009313c2e0c375abc8150c26380b899e410fed4423cb3572edadbd8bf1f7c245ab5328ca856259e91e80f
+Homepage: https://www.libssh2.org
+Description: Client-side library implementing the SSH2 protocol
+
+Package: libxml2
+Architecture: aarch64
+Version: 2.15.4-1
+Maintainer: @termux
+Installed-Size: 1648
+Depends: libandroid-glob, libiconv, zlib
+Breaks: libxml2-dev
+Replaces: libxml2-dev
+Filename: pool/main/libxml2_2.15.4-1_aarch64.deb
+Size: 442364
+MD5sum: 84c982a334ed48637132785cee3c64c2
+SHA1: 5e1568d6e338a876ff72809db19cc9f0d8262113
+SHA256: 1c704f4c17c91a332a8882ca04110de972cc4184bdccb108b8e5de09941fd684
+SHA512: 3c19b5e5664f99a02c87d109da2b5d17890db16e56aa0c4bbebfefbd916019deb2e299ad6e2d6b7ce4da4d9e1179a350765bc0aa8dda0f0af8f08230a9fbc5b1
+Homepage: https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
+Description: Library for parsing XML documents
+
+Package: lld
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 20344
+Depends: libllvm (= 21.1.8-3)
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm
+Replaces: binutils-is-llvm
+Filename: pool/main/lld_21.1.8-3_aarch64.deb
+Size: 2810248
+MD5sum: d971d01d44aaef425352b10097dfbdee
+SHA1: c3891b4491c3d847a7fc5cee54c766481ad5e71f
+SHA256: 1699dc7f576e2d21686fedc0f2ac203ace0dd1399539307fc6af71f0b3737f46
+SHA512: ea64854861eb380cccfe3b19d14de837536ee2fffd268795e8d9e82f4734049924d44db992716c78e272573ba02026d8d53d65fabe9c862576aadab87a6fccec
+Homepage: https://clang.llvm.org/
+Description: LLVM-based linker
+
+Package: lldb
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 24
+Depends: clang, libandroid-spawn, libc++, libedit, libxml2, python, ncurses-ui-libs, libllvm (= 21.1.8-3)
+Breaks: lldb-dev, lldb-static
+Replaces: lldb-dev, lldb-static
+Filename: pool/main/lldb_21.1.8-3_aarch64.deb
+Size: 856
+MD5sum: 5e3eeed2bc57d957bab829522750ec44
+SHA1: 74305d6021348a0913c0abcd0dda5b0bfdf28c20
+SHA256: 8793a3f2773f6f62b729ede91cf62d7fb86d6b5b1975e64d066df03353beb4b5
+SHA512: abaa39bddf7e9ae018a4fb8aa46e9dadef82dd22057bb5df99d815abd1578b7e6065f9997fa7f26a2e637293fcc1bcbe946e7eb8a556587bd18e215bd3b8ff76
+Homepage: https://clang.llvm.org/
+Description: LLVM-based debugger
+
+Package: llvm
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 70880
+Depends: libllvm (= 21.1.8-3)
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm, libllvm (<< 11.0.0-1)
+Replaces: binutils-is-llvm, libllvm (<< 11.0.0-1)
+Filename: pool/main/llvm_21.1.8-3_aarch64.deb
+Size: 14967752
+MD5sum: 917af22524e481f8ec1fc0f3bbf2876b
+SHA1: f882c54bd99dac666bedd3ba6aa948432376d2a6
+SHA256: 782dc35b4f9df18fe19b55e7207d0e9e1498256a0162429d3a72732fb6f88a9d
+SHA512: e9d8adad462d05cf3b1a25392151111d361192df7c18f1c615b82f125545b7450b170d2e8870722340f34476c0a29071995e90c1ff0a197e36896430aca18f74
+Homepage: https://clang.llvm.org/
+Description: LLVM modular compiler and toolchain executables
+
+Package: mlir
+Architecture: aarch64
+Version: 21.1.8-3
+Maintainer: @finagolfin
+Installed-Size: 24
+Depends: libc++, ncurses, libllvm (= 21.1.8-3)
+Filename: pool/main/mlir_21.1.8-3_aarch64.deb
+Size: 824
+MD5sum: 6b4a6b650cba75e81b9b5be3268333f1
+SHA1: afa1fda17f3f5c12e58e8444dc2d99752b75e14b
+SHA256: 37e25ba79fb88c18d3ecf45c6a1df256a8eb0a3cea8fdec275cc9599a5eefacc
+SHA512: f932f8b6d7d178208ee7459fa852507cca055596bae65ab24a1b81e81fbfb3132cc7b9c263a2a17ecf18915ae3096926d8d48ab425af6b67f7e489a17ea774bc
+Homepage: https://clang.llvm.org/
+Description: A Multi-Level Intermediate Representation for compilers from LLVM
+
+Package: ncurses-ui-libs
+Architecture: aarch64
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 148
+Depends: ncurses (= 6.6.20260307+really6.5.20250830)
+Breaks: ncurses (<< 6.4)
+Replaces: ncurses (<< 6.4)
+Filename: pool/main/ncurses-ui-libs_6.6.20260307+really6.5.20250830_aarch64.deb
+Size: 33028
+MD5sum: 91b4b2715a173de9507b76c194620efa
+SHA1: f92304cdf83de89cddcbb313c17e81e7faaa4336
+SHA256: fd8c28f4ff7d0747db4e758c9c298cb3e52eea378d3dd713a5bc3e73fc076342
+SHA512: d21de82b0de2ab4938e1bfd1f20c9ab85ceacbafbdbdab96d35f02f69f47bd3983102a57fe701cdc04af0cdaa45d1d87771a33b98d24f7d26d79d0ebcb6e3c55
+Homepage: https://invisible-island.net/ncurses/
+Description: Libraries for terminal user interfaces based on ncurses
+
+Package: ncurses
+Architecture: aarch64
+Version: 6.6.20260307+really6.5.20250830
+Maintainer: @termux
+Installed-Size: 1604
+Breaks: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Replaces: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Filename: pool/main/ncurses_6.6.20260307+really6.5.20250830_aarch64.deb
+Size: 558036
+MD5sum: 64a87ac4f623e81808d126656a77b0d7
+SHA1: d4b41b5d425a94679ce521b51a82e0ffb54c2a59
+SHA256: 3eb243a3f12a737c056a597c50dc9d080ec9eefef1238241aaf75ae959ed16b7
+SHA512: daf07c592e70c4c10f96c68a79eefc5b43cbc903144e1f13e859552fec92d4b324e174fbe38c955decd3fea18d5aec9f932b8c1d86d3c5b5e4e3ad1db3fea771
+Homepage: https://invisible-island.net/ncurses/
+Description: Library for text-based user interfaces in a terminal-independent manner
+
+Package: ndk-sysroot
+Architecture: aarch64
+Version: 30
+Maintainer: @termux
+Installed-Size: 28436
+Conflicts: libutil-dev, libgcc, libandroid-support-dev
+Replaces: libutil-dev, libgcc, libandroid-support-dev, ndk-stl
+Filename: pool/main/ndk-sysroot_30_aarch64.deb
+Size: 1997052
+MD5sum: f6833bc078e9c3630fcc0778bb5e0f6d
+SHA1: b3be909b81a4d1895b542d637fe9604e4a24c11f
+SHA256: e5de47fc219f225e7924838ece637c2a3369eb60d1332488657b231ba7187775
+SHA512: d71463deb27441f606c37f1c5292b64696b5203a4d0f5619317a80be965bb618e33ef89d33579087133f4b73370dcadfe8f3c0a76795c0d6f209d878ad80a3da
+Homepage: https://developer.android.com/tools/sdk/ndk/index.html
+Description: System header and library files from the Android NDK needed for compiling C programs
+
+Package: openssl
+Architecture: aarch64
+Version: 1:3.6.5
+Maintainer: @termux
+Installed-Size: 8532
+Depends: ca-certificates, zlib
+Conflicts: libcurl (<< 7.61.0-1)
+Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
+Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
+Filename: pool/main/openssl_1:3.6.5_aarch64.deb
+Size: 2484296
+MD5sum: 4cd5782483e05946f94b38e4c9e8e4b1
+SHA1: 80134f1fa0a00049e64daa95e51e66ea58bb229c
+SHA256: 6dc9dc6d6b9b0480ee9605bfc88dd9c3ceb81bd47d304d994bd096483fd90dcb
+SHA512: 0afa48a82fa8a13adba759f1f4903b6349f56c2467cfe40f6c66a520d1c218368a32b287f0e08571b47cc6aa03adc4d955b1c8e7c2d83fa35a021666d0478fee
+Homepage: https://www.openssl.org/
+Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+
+Package: pcre2
+Architecture: aarch64
+Version: 10.49
+Maintainer: @termux
+Installed-Size: 4432
+Breaks: pcre2-dev
+Replaces: pcre2-dev
+Filename: pool/main/pcre2_10.49_aarch64.deb
+Size: 1001372
+MD5sum: 1dd7187402f0ffaec8af898a514092ce
+SHA1: 34a3c637395f73edbcbab3ea3d29d5dcff0ba052
+SHA256: aa5d1bb85776540244a9d07fe6e7ab06353dc03b06b34059959e5765222151ab
+SHA512: df1e492e59b9ea0799c3de074647dc1def8e1865b880a08e46bcc757c40ea3ef1bf9f5ec387223751123fe57eaa3f7d1a6cf74b31ca914aaa3e390d195dc8262
+Homepage: https://pcre2project.github.io/pcre2/
+Description: Perl 5 compatible regular expression library
+
+Package: python
+Architecture: aarch64
+Version: 3.14.10
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 26516
+Provides: python3
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib, zstd
+Recommends: python-ensurepip-wheels, python-pip
+Suggests: python-tkinter
+Breaks: python2 (<= 2.7.15), python-dev
+Replaces: python-dev
+Filename: pool/main/python_3.14.10_aarch64.deb
+Size: 4891976
+MD5sum: dadcc6913015958ef009c75aeb67b6da
+SHA1: 1d889bbab6c51628a104cb38978dc00188728b0f
+SHA256: e79c9e574d41d8859e7b7753ede1b10c8ec92f16bcbb2a2965bb2f552e8901c7
+SHA512: 4b943c8a77cca8737df38a215b00faa275e39ddf1f5a10dec6c6f76f231033e6c0a4d55a7de8c9168f64d0f34d04c409ab653dbdf17440f6180d54650dfd0444
+Homepage: https://python.org/
+Description: Python 3 programming language intended to enable clear programs
+
+Package: readline
+Architecture: aarch64
+Version: 8.3.6
+Maintainer: @termux
+Installed-Size: 1932
+Depends: libandroid-support, ncurses
+Breaks: bash (<< 5.0), readline-dev
+Replaces: readline-dev
+Filename: pool/main/readline_8.3.6_aarch64.deb
+Size: 294496
+MD5sum: 2956228db09b36adb7a1019ac788bb37
+SHA1: 7492251810bc41ea28964f3cf1a0f84ca5082d26
+SHA256: 4dde0dea835a75756379620bb3aa68b2d29024e91e85df97b3ebe43924ccf91f
+SHA512: b7a0d8bc09fb19d1ee0be6b43bb4b2877edfad46a14a9889de17893f5b26628ad3d5d4a27854333c003243aba7114f88b2d41780cd0ab5d9e166618e5a7763e8
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: Library that allow users to edit command lines as they are typed in
+
+Package: zlib
+Architecture: aarch64
+Version: 1.4
+Maintainer: @termux
+Installed-Size: 268
+Breaks: ndk-sysroot (<< 19b-3), zlib-dev
+Replaces: ndk-sysroot (<< 19b-3), zlib-dev
+Filename: pool/main/zlib_1.4_aarch64.deb
+Size: 63756
+MD5sum: a53befc2538aa9d262f271cbad9bda83
+SHA1: a43e712089847d9b8fd9ce6ba51558c3d7a048b2
+SHA256: 4c376161a196e3658bd697e9f02d1dd80814afc56eaa2e4ba2a15e7a6dbad74c
+SHA512: d42612f3c48426d8adcbb57bb2279587317ac8f5b36a0a018742807b5731ebb41fbbe84fec6fe815bab870052e98728a964db1253ace424cb5b422d0507f441c
+Homepage: https://www.zlib.net/
+Description: Compression library implementing the deflate compression method found in gzip and PKZIP
+
+Package: zstd
+Architecture: aarch64
+Version: 1.5.7-1
+Maintainer: @termux
+Installed-Size: 1312
+Depends: liblzma, zlib
+Breaks: zstd-dev
+Replaces: zstd-dev
+Filename: pool/main/zstd_1.5.7-1_aarch64.deb
+Size: 361140
+MD5sum: dbce8ff96c7ff27956213e845506da85
+SHA1: 8c662a49133bd79f6add163c57000f1b48450e8a
+SHA256: cfa42c153f8d79da773dc467ae3fce1f376fd4ceba0ba18c237db5caa2c35fd2
+SHA512: bb9aa1d5c54cb99303bc20c5b406acb71ac7e6c9440f4bdd6766b2063fa3a72783571b7cd0c339b356b15fe3d8df09be5032404a945b2f7ac221a6379573c39b
+Homepage: https://github.com/facebook/zstd
+Description: Zstandard compression
+
