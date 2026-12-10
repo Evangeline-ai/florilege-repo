@@ -1147,3 +1147,21 @@ SHA512: bb9aa1d5c54cb99303bc20c5b406acb71ac7e6c9440f4bdd6766b2063fa3a72783571b7c
 Homepage: https://github.com/facebook/zstd
 Description: Zstandard compression
 
+
+
+Package: openjdk-21
+Architecture: aarch64
+Version: 21.0.13.1
+Maintainer: @termux
+Installed-Size: 249172
+Depends: ca-certificates-java, libandroid-shmem, libandroid-spawn, libiconv, libjpeg-turbo, zlib, littlecms, alsa-plugins
+Recommends: openjdk-21-x, resolv-conf
+Suggests: cups
+Filename: https://github.com/Evangeline-ai/florilege-repo/releases/download/20261210-1/openjdk-21_21.0.13.1_aarch64.deb
+Size: 106019064
+MD5sum: 0805c540654aa462da36e0b9615a124d
+SHA1: bdd189fe2c79ffdb75691b53267c4a99f31c6a84
+SHA256: 2cfd61fab6bdc76bc78030199f4b339aa641afd1ff3f21122a7ca018446a7a83
+SHA512: ea9f6dba6718242816548e71973aa87bf566c91445966825840ff79e88208005dbb63f6e2414edb3c79b112db6508e045b70d38e9e35c8f9348e78986cbfece5
+Homepage: https://openjdk.java.net
+Description: Java development kit and runtime
