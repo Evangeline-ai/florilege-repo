@@ -94,14 +94,14 @@ Package: d8
 Architecture: all
 Version: 37.0.0
 Maintainer: @termux
-Installed-Size: 20100
+Installed-Size: 20096
 Depends: openjdk-21
 Filename: pool/main/d8_37.0.0_all.deb
-Size: 14740648
-MD5sum: 78766abbcb8807af8451eceb2fa26166
-SHA1: 7f729f34c580204349506a4a6830b58baf7ea610
-SHA256: 3d29a2ed2ae86ba0f06a39071b5c4b848370019f3aa24bad34ea293938ff5335
-SHA512: 247b55fbb3069eab4d84a1c21ddbd13ada97ae83fca9de1213419208b333cc01ba9e69146b0cb33db7325365e514e46fc32db462f5e1c5052ba343bdf34512b9
+Size: 15048428
+MD5sum: 7b8241de5cbb052e8dce63d5b480d271
+SHA1: f0822ae356e02364e4ad149fea52bebd67e3495f
+SHA256: a0c0b4599a1adf2401a6c8ad677c30b15d688311bfe861ee4f0f5dfb836dd9aa
+SHA512: c4c0d38c0e9dc1a1b810efef221a82e5ff4b164e8620c5bc4a81b96fb70dc776d1e43b168f48ca9d18055f0ae760552a4208324b20bb909c0b074691f6a584b6
 Homepage: https://developer.android.com/studio/command-line/d8
 Description: DEX bytecode compiler from Android SDK
 
@@ -160,14 +160,14 @@ Package: kotlin
 Architecture: all
 Version: 2.5.0
 Maintainer: @termux
-Installed-Size: 97260
+Installed-Size: 97256
 Depends: openjdk-21
 Filename: pool/main/kotlin_2.5.0_all.deb
-Size: 89276132
-MD5sum: 9e0f3309b86d762748f976d39cc7de2a
-SHA1: f7cab5f2daf896f4d8aee405ee8e836d813d738f
-SHA256: a6fa37e6528b777d33c00751a6be871d0585f38c3d5f547110f06a1d79e0fc67
-SHA512: 232621323b0f1819f9bd9f6318ce45e011de7df7e8bf7118ae611117f12dbffc1d84644f5194c7dd5a7334cd0d87c1a547ecdc16450cb8a6164ca9157ba54ea1
+Size: 88952074
+MD5sum: 952f7fb96663a9d02559b996adb07151
+SHA1: e0761a694bed68c9b93e295c7d9ac05b50778d33
+SHA256: 3f9729aebca7586c9dcb44e9a7e57a64a674c8e7df1b5dad898f724af2f3d339
+SHA512: 8b70dc725eb541f2f72970ae11a79eed50baca5effe5299c958aa1ac9f796e828b75ebd9a15160232cee755db659f574bd42bf331e39f7953acbde3e6f0f5688
 Homepage: https://kotlinlang.org/
 Description: The Kotlin Programming Language
 
@@ -1153,15 +1153,15 @@ Package: openjdk-21
 Architecture: aarch64
 Version: 21.0.13.1
 Maintainer: @termux
-Installed-Size: 249172
+Installed-Size: 249180
 Depends: ca-certificates-java, libandroid-shmem, libandroid-spawn, libiconv, libjpeg-turbo, zlib, littlecms, alsa-plugins
 Recommends: openjdk-21-x, resolv-conf
 Suggests: cups
-Filename: https://github.com/Evangeline-ai/florilege-repo/releases/download/20261210-1/openjdk-21_21.0.13.1_aarch64.deb
-Size: 106019064
-MD5sum: 0805c540654aa462da36e0b9615a124d
-SHA1: bdd189fe2c79ffdb75691b53267c4a99f31c6a84
-SHA256: 2cfd61fab6bdc76bc78030199f4b339aa641afd1ff3f21122a7ca018446a7a83
-SHA512: ea9f6dba6718242816548e71973aa87bf566c91445966825840ff79e88208005dbb63f6e2414edb3c79b112db6508e045b70d38e9e35c8f9348e78986cbfece5
+Filename: https://github.com/Evangeline-ai/florilege-repo/releases/download/20261215-1/openjdk-21_21.0.13.1_aarch64.deb
+Size: 106023148
+MD5sum: db75d355468f513b704d16622d012f22
+SHA1: d5cb3168c359807a6065caad93fa789122d25300
+SHA256: 95df48414ec4fdb2ff7aa6e2986a647dc8427aaf064a7cb4c38d20a57371f26c
+SHA512: 5012c8ef0f186cfb0b1df740e049dd51171756317fbd32956b13d14529674976d8b35543e4a9966c721071fa47b41c1ea478223ddf48e3de80fe22558787426f
 Homepage: https://openjdk.java.net
 Description: Java development kit and runtime
